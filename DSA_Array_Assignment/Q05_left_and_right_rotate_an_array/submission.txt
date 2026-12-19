@@ -1,0 +1,17 @@
+SUBMISSION DETAILS
+
+Question: 5 - Left and Right Rotate an Array
+Student name: ______________________________
+Register / Roll number: _____________________
+Course / Section: ___________________________
+Submission date: ____________________________
+
+Algorithm / pattern: Left and Right Rotate an Array
+Sample input: see input.txt
+Sample output: see output.txt
+
+Compile (GCC): gcc -std=c11 -Wall -Wextra program.c -o program
+Run (Linux/macOS): ./program < input.txt
+Run (Windows MinGW): program.exe < input.txt
+
+Before final submission, fill in your details and test any additional cases required by your instructor.

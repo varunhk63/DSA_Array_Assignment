@@ -1,0 +1,10 @@
+Question 13: Sort an Array - Bubble Sort
+
+Sort the given integers in ascending order using bubble sort.
+
+Constraints are as specified in the assignment prompt.
+
+Input format:
+N (1 to 10000), followed by N integers.
+Output format:
+Print the sorted array.

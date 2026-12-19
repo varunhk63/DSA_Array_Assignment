@@ -1,0 +1,10 @@
+Question 9: Maximum Subarray Sum - Kadane's Algorithm
+
+Find the largest sum among all non-empty contiguous subarrays.
+
+Constraints are as specified in the assignment prompt.
+
+Input format:
+N (1 to 100000), followed by N integers.
+Output format:
+Print the maximum subarray sum.

@@ -1,0 +1,10 @@
+Question 12: Maximum Sum of K Consecutive Elements - Sliding Window
+
+Find the maximum sum of any contiguous window of exactly K elements.
+
+Constraints are as specified in the assignment prompt.
+
+Input format:
+N K, followed by N non-negative integers.
+Output format:
+Print the maximum window sum, or -1 if N is smaller than K.

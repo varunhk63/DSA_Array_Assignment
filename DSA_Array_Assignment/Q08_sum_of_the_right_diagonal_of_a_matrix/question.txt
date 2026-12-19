@@ -1,0 +1,10 @@
+Question 8: Sum of the Right Diagonal of a Matrix
+
+Find the sum of the secondary (right-to-left) diagonal of an N by N square matrix.
+
+Constraints are as specified in the assignment prompt.
+
+Input format:
+N (1 to 100), followed by N*N integers row by row.
+Output format:
+Print the sum of elements at positions matrix[i][N-1-i].

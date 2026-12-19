@@ -1,0 +1,10 @@
+Question 7: Two Sum - Return Indices
+
+Find the two distinct indices whose values add to target. Exactly one solution is guaranteed.
+
+Constraints are as specified in the assignment prompt.
+
+Input format:
+N; N integers; target.
+Output format:
+Print the two 0-based indices.

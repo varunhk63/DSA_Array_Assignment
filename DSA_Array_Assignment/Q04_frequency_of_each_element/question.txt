@@ -1,0 +1,10 @@
+Question 4: Frequency of Each Element
+
+Count how many times each distinct value occurs. Display values in the order they first appear.
+
+Constraints are as specified in the assignment prompt.
+
+Input format:
+N, followed by N integers.
+Output format:
+Print one value and its frequency per line.

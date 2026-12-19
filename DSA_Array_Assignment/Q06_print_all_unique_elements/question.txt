@@ -1,0 +1,10 @@
+Question 6: Print All Unique Elements
+
+Print elements that occur exactly once in the array, preserving their original order.
+
+Constraints are as specified in the assignment prompt.
+
+Input format:
+N, followed by N integers.
+Output format:
+Print all values whose frequency is exactly one. Print -1 if none exist.

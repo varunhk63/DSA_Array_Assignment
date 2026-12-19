@@ -1,0 +1,10 @@
+Question 1: Remove Duplicate Elements in an Array
+
+Given N integers, remove duplicate values while preserving the order of their first occurrence.
+
+Constraints are as specified in the assignment prompt.
+
+Input format:
+N, followed by N integers.
+Output format:
+Print the array after removing duplicates.

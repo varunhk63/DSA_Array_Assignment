@@ -1,0 +1,10 @@
+Question 11: Majority Element - Boyer-Moore Voting
+
+Find the value occurring more than N/2 times. If no majority element exists, print -1.
+
+Constraints are as specified in the assignment prompt.
+
+Input format:
+N (1 to 100000), followed by N integers.
+Output format:
+Print the majority element or -1.

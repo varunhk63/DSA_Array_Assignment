@@ -1,0 +1,10 @@
+Question 10: Reverse an Array - Two Pointers
+
+Reverse the array in place using two pointers.
+
+Constraints are as specified in the assignment prompt.
+
+Input format:
+N (1 to 1000000), followed by N integers.
+Output format:
+Print the reversed array.
